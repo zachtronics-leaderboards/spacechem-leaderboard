@@ -1,4 +1,4 @@
-SOLUTION:Desperate Measures,whoever314/12345ieee,2414-6-171
+SOLUTION:Desperate Measures,whoever314/12345ieee/cdxy_,2414-6-167
 COMPONENT:'drag-arbitrary-input',3,13,''
 PIPE:0,2,1
 PIPE:0,2,0
@@ -93,7 +93,6 @@ MEMBER:'instr-arrow',0,0,64,0,5,0,0
 MEMBER:'instr-grab',-1,1,128,0,5,0,0
 MEMBER:'instr-bond',-1,0,128,1,1,0,0
 MEMBER:'instr-bond',-1,0,128,2,1,0,0
-MEMBER:'instr-sync',-1,0,128,3,1,0,0
 MEMBER:'instr-bond',-1,0,128,4,5,0,0
 MEMBER:'instr-output',-1,0,128,5,1,0,0
 MEMBER:'instr-bond',-1,0,128,5,5,0,0
@@ -108,7 +107,6 @@ MEMBER:'instr-arrow',0,0,16,0,5,0,0
 MEMBER:'instr-grab',-1,1,32,0,5,0,0
 MEMBER:'instr-bond',-1,1,32,1,1,0,0
 MEMBER:'instr-bond',-1,0,32,2,1,0,0
-MEMBER:'instr-sync',-1,0,32,3,5,0,0
 MEMBER:'instr-bond',-1,0,32,4,5,0,0
 MEMBER:'instr-output',-1,0,32,5,1,0,0
 MEMBER:'instr-bond',-1,1,32,5,5,0,0
@@ -217,7 +215,6 @@ MEMBER:'feature-bonder',-1,0,1,9,4,0,0
 MEMBER:'feature-bonder',-1,0,1,1,1,0,0
 MEMBER:'instr-arrow',90,0,64,4,3,0,0
 MEMBER:'instr-arrow',0,0,64,4,4,0,0
-MEMBER:'instr-sync',-1,0,128,4,4,0,0
 MEMBER:'instr-grab',-1,1,128,5,4,0,0
 MEMBER:'instr-output',-1,1,128,6,3,0,0
 MEMBER:'instr-output',-1,0,128,7,3,0,0
@@ -230,7 +227,6 @@ MEMBER:'instr-rotate',-1,0,32,1,5,0,0
 MEMBER:'instr-arrow',-90,0,16,1,6,0,0
 MEMBER:'instr-grab',-1,1,32,1,6,0,0
 MEMBER:'instr-input',-1,1,32,2,6,0,0
-MEMBER:'instr-sync',-1,0,32,3,5,0,0
 MEMBER:'instr-arrow',90,0,16,4,5,0,0
 MEMBER:'instr-grab',-1,2,32,4,5,0,0
 MEMBER:'instr-arrow',180,0,16,4,6,0,0
