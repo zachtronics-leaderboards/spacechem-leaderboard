@@ -1,7 +1,7 @@
-SOLUTION:Benzene Machine,andy,8291-2-37,S
+SOLUTION:Benzene Machine,Andy/cdxy_,8288-2-37
 COMPONENT:'drag-nuclear-reactor',4,5,''
 MEMBER:'instr-start',180,0,128,1,0,0,0
-MEMBER:'instr-start',180,0,32,5,3,0,0
+MEMBER:'instr-start',180,0,32,2,3,0,0
 MEMBER:'feature-bonder',-1,0,1,9,4,0,0
 MEMBER:'feature-bonder',-1,0,1,9,3,0,0
 MEMBER:'feature-bonder',-1,0,1,9,2,0,0
