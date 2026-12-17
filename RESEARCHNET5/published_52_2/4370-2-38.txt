@@ -1,4 +1,4 @@
-SOLUTION:Contaminated,Zemyla,4424-2-39
+SOLUTION:Contaminated,Zemyla/cdxy_,4370-2-38
 COMPONENT:'drag-arbitrary-input',1,5,''
 PIPE:0,2,1
 PIPE:0,3,1
@@ -82,7 +82,6 @@ MEMBER:'instr-grab',-1,0,128,2,4,0,0
 MEMBER:'instr-input',-1,0,128,2,5,0,0
 MEMBER:'instr-arrow',180,0,64,2,6,0,0
 MEMBER:'instr-bond',-1,0,128,2,6,0,0
-MEMBER:'instr-input',-1,0,128,3,1,0,0
 MEMBER:'instr-arrow',180,0,64,7,1,0,0
 MEMBER:'instr-output',-1,0,128,7,2,0,0
 MEMBER:'instr-grab',-1,2,128,7,3,0,0
