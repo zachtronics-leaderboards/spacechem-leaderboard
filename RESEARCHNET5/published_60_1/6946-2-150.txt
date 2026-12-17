@@ -1,4 +1,4 @@
-SOLUTION:Impostor,whoever314/12345ieee,6946-2-151,symbols
+SOLUTION:Impostor,whoever314/12345ieee/cdxy_,6946-2-150
 COMPONENT:'drag-arbitrary-input',1,5,''
 PIPE:0,2,1
 PIPE:0,2,2
@@ -30,7 +30,6 @@ MEMBER:'instr-arrow',180,0,64,6,6,0,0
 MEMBER:'instr-input',-1,1,128,7,1,0,0
 MEMBER:'instr-arrow',90,0,64,7,2,0,0
 MEMBER:'instr-fuse',-1,0,128,7,2,0,0
-MEMBER:'instr-output',-1,0,128,7,3,0,0
 MEMBER:'instr-arrow',180,0,64,7,4,0,0
 MEMBER:'instr-arrow',0,0,16,3,4,0,0
 MEMBER:'instr-arrow',-90,0,16,3,5,0,0
