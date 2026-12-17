@@ -1,4 +1,4 @@
-SOLUTION:Freedom of Choice,vpumeyyv,4392-3-68,Priming for better symbols
+SOLUTION:Freedom of Choice,vpumeyyv/cdxy_,4392-3-67
 COMPONENT:'drag-ancient-input',1,3,''
 PIPE:0,2,0
 PIPE:0,3,0
@@ -72,7 +72,6 @@ MEMBER:'instr-input',-1,1,128,2,4,0,0
 MEMBER:'instr-bond',-1,0,128,2,5,0,0
 MEMBER:'instr-arrow',0,0,64,2,6,0,0
 MEMBER:'instr-arrow',180,0,64,3,4,0,0
-MEMBER:'instr-rotate',-1,1,128,3,4,0,0
 MEMBER:'instr-arrow',-90,0,64,3,5,0,0
 MEMBER:'instr-rotate',-1,1,128,3,5,0,0
 MEMBER:'instr-arrow',180,0,64,8,0,0,0
