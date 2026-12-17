@@ -1,4 +1,4 @@
-SOLUTION:Mixed Acids,12345ieee,10896-2-55,Unnamed Solution
+SOLUTION:Mixed Acids,12345ieee/cdxy_,10896-2-54
 COMPONENT:'drag-arbitrary-input',1,5,''
 PIPE:0,2,1
 PIPE:0,2,2
@@ -75,7 +75,6 @@ MEMBER:'instr-toggle',90,0,32,3,6,0,0
 MEMBER:'instr-arrow',0,0,16,3,7,0,0
 MEMBER:'instr-sync',-1,0,32,3,7,0,0
 MEMBER:'instr-arrow',180,0,16,4,4,0,0
-MEMBER:'instr-arrow',-90,0,16,4,5,0,0
 MEMBER:'instr-grab',-1,2,32,4,5,0,0
 MEMBER:'instr-arrow',-90,0,16,4,7,0,0
 PIPE:0,4,1
