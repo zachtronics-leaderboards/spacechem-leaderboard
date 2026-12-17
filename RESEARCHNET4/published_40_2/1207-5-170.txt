@@ -1,4 +1,4 @@
-SOLUTION:Miller-Urey,whoever314/ToughThought,1207-5-171,1207-5-171
+SOLUTION:Miller-Urey,whoever314/ToughThought/cdxy_,1207-5-170
 COMPONENT:'drag-arbitrary-input',3,13,''
 PIPE:0,2,1
 PIPE:0,2,2
@@ -182,7 +182,6 @@ MEMBER:'instr-bond',-1,0,32,3,3,0,0
 MEMBER:'instr-grab',-1,2,32,3,4,0,0
 MEMBER:'instr-sensor',-90,0,32,3,5,0,1
 MEMBER:'instr-input',-1,0,32,4,0,0,0
-MEMBER:'instr-arrow',180,0,16,4,5,0,0
 MEMBER:'instr-sensor',0,0,32,4,5,0,1
 MEMBER:'instr-output',-1,1,32,6,5,0,0
 MEMBER:'instr-arrow',180,0,16,7,5,0,0
