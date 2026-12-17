@@ -1,4 +1,4 @@
-SOLUTION:Discombobulate,ToughThought,2939-4-232
+SOLUTION:Discombobulate,ToughThought/cdxy_,2939-4-231
 COMPONENT:'drag-arbitrary-input',3,13,''
 PIPE:0,2,1
 PIPE:0,3,1
@@ -99,7 +99,6 @@ MEMBER:'instr-bond',-1,1,128,0,5,0,0
 MEMBER:'instr-arrow',0,0,64,0,6,0,0
 MEMBER:'instr-input',-1,1,128,0,6,0,0
 MEMBER:'instr-grab',-1,1,128,1,6,0,0
-MEMBER:'instr-output',-1,1,128,2,1,0,0
 MEMBER:'instr-bond',-1,1,128,3,1,0,0
 MEMBER:'instr-bond',-1,1,128,3,6,0,0
 MEMBER:'instr-output',-1,0,128,4,1,0,0
