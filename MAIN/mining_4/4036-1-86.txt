@@ -1,4 +1,4 @@
-SOLUTION:Gas Works Park,ShadowTheAge/whoever314,4036-1-87,from ShadowTheAge/12345ieee
+SOLUTION:Gas Works Park,ShadowTheAge/whoever314/cdxy_,4036-1-86
 COMPONENT:'drag-mining-input',1,7,''
 PIPE:0,3,0
 PIPE:0,3,1
@@ -108,7 +108,6 @@ MEMBER:'instr-rotate',-1,1,32,5,2,0,0
 MEMBER:'instr-rotate',-1,1,32,5,3,0,0
 MEMBER:'instr-bond',-1,1,32,5,4,0,0
 MEMBER:'instr-grab',-1,0,32,5,5,0,0
-MEMBER:'instr-bond',-1,0,32,5,6,0,0
 MEMBER:'instr-arrow',-90,0,16,5,7,0,0
 MEMBER:'instr-arrow',90,0,16,6,1,0,0
 MEMBER:'instr-grab',-1,0,32,6,2,0,0
