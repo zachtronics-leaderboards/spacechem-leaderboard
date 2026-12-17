@@ -1,4 +1,4 @@
-SOLUTION:A New Beginning,whoever314,7056-3-275,Symbols
+SOLUTION:A New Beginning,whoever314/cdxy_,7056-3-274
 COMPONENT:'drag-arbitrary-input',1,5,''
 PIPE:0,2,1
 PIPE:0,3,1
@@ -40,7 +40,6 @@ MEMBER:'instr-rotate',-1,0,128,3,5,0,0
 MEMBER:'instr-grab',-1,1,128,3,6,0,0
 MEMBER:'instr-arrow',-90,0,64,3,7,0,0
 MEMBER:'instr-input',-1,1,128,3,7,0,0
-MEMBER:'instr-bond',-1,1,128,4,1,0,0
 MEMBER:'instr-arrow',90,0,64,4,2,0,0
 MEMBER:'instr-fuse',-1,0,128,4,2,0,0
 MEMBER:'instr-rotate',-1,1,128,4,3,0,0
