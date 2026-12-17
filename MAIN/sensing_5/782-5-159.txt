@@ -1,4 +1,4 @@
-SOLUTION:No Thanks Necessary,Community,782-5-160,Community
+SOLUTION:No Thanks Necessary,Community/cdxy_,782-5-159
 COMPONENT:'drag-advanced-reactor',7,3,''
 MEMBER:'instr-start',180,0,128,9,4,0,0
 MEMBER:'instr-start',0,0,32,0,5,0,0
@@ -14,7 +14,6 @@ MEMBER:'instr-arrow',0,0,64,6,3,0,0
 MEMBER:'instr-bond',-1,1,128,6,3,0,0
 MEMBER:'instr-sensor',-90,0,128,6,5,0,8
 MEMBER:'instr-output',-1,0,128,7,4,0,0
-MEMBER:'instr-bond',-1,1,128,7,5,0,0
 MEMBER:'instr-arrow',90,0,64,8,3,0,0
 MEMBER:'instr-grab',-1,2,128,8,3,0,0
 MEMBER:'instr-arrow',180,0,64,8,4,0,0
