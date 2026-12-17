@@ -1,4 +1,4 @@
-SOLUTION:Gem Factory,Andy,3539-2-97,Archived Solution
+SOLUTION:Gem Factory,Andy/cdxy_,3539-2-96
 COMPONENT:'drag-arbitrary-input',3,13,''
 PIPE:0,2,1
 PIPE:0,3,1
@@ -80,7 +80,6 @@ MEMBER:'instr-arrow',180,0,16,6,3,0,0
 MEMBER:'instr-fuse',-1,0,32,6,3,0,0
 MEMBER:'instr-grab',-1,1,32,6,4,0,0
 MEMBER:'instr-arrow',90,0,16,7,1,0,0
-MEMBER:'instr-fuse',-1,0,32,7,1,0,0
 MEMBER:'instr-toggle',180,0,32,7,4,0,0
 MEMBER:'instr-arrow',180,0,16,7,5,0,0
 MEMBER:'instr-toggle',-90,0,32,7,5,0,0
