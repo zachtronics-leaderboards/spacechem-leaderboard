@@ -1,4 +1,4 @@
-SOLUTION:Hydroxides,Andy/12345ieee,2225-2-34,Stealing from Andy that stole from me that stole from...
+SOLUTION:Hydroxides,Andy/12345ieee/cdxy_,2212-2-34
 COMPONENT:'drag-arbitrary-input',1,5,''
 PIPE:0,2,1
 PIPE:0,3,1
@@ -43,7 +43,7 @@ PIPE:0,8,-6
 PIPE:0,9,-6
 COMPONENT:'drag-starter-reactor',13,11,''
 MEMBER:'instr-start',180,0,128,1,7,0,0
-MEMBER:'instr-start',180,0,32,9,6,0,0
+MEMBER:'instr-start',180,0,32,4,6,0,0
 MEMBER:'feature-bonder',-1,0,1,2,1,0,0
 MEMBER:'feature-bonder',-1,0,1,1,2,0,0
 MEMBER:'feature-bonder',-1,0,1,0,2,0,0
