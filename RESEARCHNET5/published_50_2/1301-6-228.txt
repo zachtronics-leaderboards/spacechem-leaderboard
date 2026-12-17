@@ -1,4 +1,4 @@
-SOLUTION:Break-up,serbaldrig,1301-6-229
+SOLUTION:Break-up,serbaldrig/cdxy_,1301-6-228
 COMPONENT:'drag-arbitrary-input',3,13,''
 PIPE:0,2,1
 PIPE:0,2,2
@@ -72,7 +72,6 @@ MEMBER:'instr-arrow',0,0,64,1,1,0,0
 MEMBER:'instr-grab',-1,1,128,1,1,0,0
 MEMBER:'instr-input',-1,0,128,1,2,0,0
 MEMBER:'instr-arrow',-90,0,64,1,4,0,0
-MEMBER:'instr-bond',-1,1,128,1,4,0,0
 MEMBER:'instr-sync',-1,0,128,4,1,0,0
 MEMBER:'instr-bond',-1,1,128,5,1,0,0
 MEMBER:'instr-arrow',90,0,64,7,1,0,0
