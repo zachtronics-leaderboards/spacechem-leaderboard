@@ -1,4 +1,4 @@
-SOLUTION:Spaghetti Hoops,andy,1667-1-88,c
+SOLUTION:Spaghetti Hoops,Andy/cdxy_,1667-1-87
 COMPONENT:'custom-research-reactor',2,0,''
 MEMBER:'instr-start',180,0,128,9,2,0,0
 MEMBER:'instr-start',180,0,32,2,2,0,0
@@ -55,7 +55,6 @@ MEMBER:'instr-arrow',-90,0,64,9,6,0,0
 MEMBER:'instr-arrow',-90,0,64,9,7,0,0
 MEMBER:'instr-arrow',90,0,16,0,1,0,0
 MEMBER:'instr-sensor',0,0,32,0,1,0,16
-MEMBER:'instr-arrow',90,0,16,0,2,0,0
 MEMBER:'instr-sensor',-90,0,32,0,2,0,16
 MEMBER:'instr-bond',-1,1,32,0,5,0,0
 MEMBER:'instr-arrow',0,0,16,0,6,0,0
