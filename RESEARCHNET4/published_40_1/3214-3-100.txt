@@ -1,4 +1,4 @@
-SOLUTION:Inorganic Pigments,ToughThought,3214-3-101
+SOLUTION:Inorganic Pigments,ToughThought/cdxy_,3214-3-100
 COMPONENT:'drag-arbitrary-input',1,5,''
 PIPE:0,2,1
 PIPE:0,3,1
@@ -120,7 +120,6 @@ MEMBER:'instr-arrow',180,0,64,7,5,0,0
 MEMBER:'instr-output',-1,1,128,7,5,0,0
 MEMBER:'instr-grab',-1,2,128,8,2,0,0
 MEMBER:'instr-toggle',90,0,128,9,2,0,0
-MEMBER:'instr-output',-1,0,128,9,4,0,0
 MEMBER:'instr-arrow',180,0,64,9,5,0,0
 MEMBER:'instr-arrow',90,0,16,0,0,0,0
 MEMBER:'instr-arrow',0,0,16,0,7,0,0
