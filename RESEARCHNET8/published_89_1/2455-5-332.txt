@@ -1,4 +1,4 @@
-SOLUTION:A New Beginning,Community,2455-5-334
+SOLUTION:A New Beginning,Community/cdxy_,2455-5-332
 COMPONENT:'drag-nuclear-reactor',4,4,''
 MEMBER:'instr-start',-90,0,128,8,7,0,0
 MEMBER:'instr-start',0,0,32,0,4,0,0
@@ -154,7 +154,6 @@ MEMBER:'instr-arrow',180,0,64,7,6,0,0
 MEMBER:'instr-bond',-1,0,128,7,6,0,0
 MEMBER:'instr-arrow',180,0,64,8,0,0,0
 MEMBER:'instr-input',-1,1,128,8,0,0,0
-MEMBER:'instr-output',-1,0,128,8,1,0,0
 MEMBER:'instr-arrow',-90,0,64,8,3,0,0
 MEMBER:'instr-output',-1,0,128,8,3,0,0
 MEMBER:'instr-arrow',180,0,64,9,1,0,0
@@ -283,7 +282,6 @@ MEMBER:'instr-grab',-1,1,32,1,6,0,0
 MEMBER:'instr-arrow',0,0,16,2,4,0,0
 MEMBER:'instr-toggle',-90,0,32,2,5,0,0
 MEMBER:'instr-input',-1,1,32,2,6,0,0
-MEMBER:'instr-output',-1,0,32,3,4,0,0
 MEMBER:'instr-rotate',-1,0,32,4,4,0,0
 MEMBER:'instr-rotate',-1,1,32,4,5,0,0
 MEMBER:'instr-output',-1,1,32,5,6,0,0
