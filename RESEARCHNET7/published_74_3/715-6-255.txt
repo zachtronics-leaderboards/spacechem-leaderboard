@@ -1,4 +1,4 @@
-SOLUTION:A Glass of Water,ToughThought,715-6-257,avoids precog
+SOLUTION:A Glass of Water,ToughThought/cdxy_,715-6-255
 COMPONENT:'drag-arbitrary-input',1,5,''
 PIPE:0,2,1
 PIPE:0,2,0
@@ -352,7 +352,6 @@ MEMBER:'instr-grab',-1,1,128,1,4,0,0
 MEMBER:'instr-grab',-1,1,128,2,1,0,0
 MEMBER:'instr-input',-1,1,128,2,3,0,0
 MEMBER:'instr-input',-1,1,128,2,4,0,0
-MEMBER:'instr-sync',-1,0,128,3,3,0,0
 MEMBER:'instr-input',-1,0,128,3,4,0,0
 MEMBER:'instr-input',-1,0,128,4,3,0,0
 MEMBER:'instr-rotate',-1,0,128,5,1,0,0
@@ -368,7 +367,6 @@ MEMBER:'instr-arrow',0,0,16,2,4,0,0
 MEMBER:'instr-bond',-1,0,32,2,4,0,0
 MEMBER:'instr-grab',-1,1,32,3,3,0,0
 MEMBER:'instr-output',-1,1,32,3,4,0,0
-MEMBER:'instr-sync',-1,0,32,4,3,0,0
 MEMBER:'instr-rotate',-1,1,32,4,4,0,0
 MEMBER:'instr-output',-1,0,32,5,3,0,0
 MEMBER:'instr-rotate',-1,1,32,5,4,0,0
