@@ -1,4 +1,4 @@
-SOLUTION:Freon,Andy,112-1-63,/P
+SOLUTION:Freon,Andy/cdxy_,112-1-61,/P
 COMPONENT:'custom-research-reactor',2,0,''
 MEMBER:'instr-start',180,0,128,9,2,0,0
 MEMBER:'instr-start',0,0,32,0,1,0,0
@@ -36,7 +36,6 @@ MEMBER:'instr-sync',-1,0,128,7,1,0,0
 MEMBER:'instr-arrow',-90,0,64,7,2,0,0
 MEMBER:'instr-grab',-1,2,128,7,2,0,0
 MEMBER:'instr-arrow',-90,0,64,7,3,0,0
-MEMBER:'instr-rotate',-1,1,128,7,3,0,0
 MEMBER:'instr-input',-1,0,128,8,2,0,0
 MEMBER:'instr-arrow',90,0,16,1,1,0,0
 MEMBER:'instr-grab',-1,1,32,1,1,0,0
@@ -68,6 +67,5 @@ MEMBER:'instr-output',-1,0,32,7,1,0,0
 MEMBER:'instr-arrow',-90,0,16,7,2,0,0
 MEMBER:'instr-grab',-1,2,32,7,2,0,0
 MEMBER:'instr-arrow',-90,0,16,7,3,0,0
-MEMBER:'instr-rotate',-1,1,32,7,3,0,0
 PIPE:0,4,1
 PIPE:1,4,2
